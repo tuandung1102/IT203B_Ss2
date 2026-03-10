@@ -1,0 +1,11 @@
+*Kiểm tra User có phải Admin không (true/false) → Predicate<User>
+Vì Predicate dùng để kiểm tra điều kiện và trả về boolean.
+
+*Chuyển User thành String chứa username → Function<User, String>
+Vì Function dùng để biến đổi một kiểu dữ liệu sang kiểu khác.
+
+*In thông tin User ra Console → Consumer<User>
+Vì Consumer dùng để nhận dữ liệu và thực hiện hành động, không trả về giá trị.
+
+*Khởi tạo User mới với giá trị mặc định → Supplier<User>
+Vì Supplier dùng để tạo và cung cấp một đối tượng mà không cần tham số đầu vào.
